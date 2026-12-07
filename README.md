@@ -1,5 +1,5 @@
 <div align="center">
-  <h1> PROJECT TERAXX DYNAMICS — TERAXX X-CORE</h1>
+  <h1>TERAXX X-CORE desert version</h1>
   <h3><i>"Bashing Beyond Crashing."</i></h3>
   <p>An ESP32-powered, custom-built RC vehicle platform featuring gamepad/phone control, gyro integrated experience, and a live web telemetry HUD etc.</p>
 </div>
