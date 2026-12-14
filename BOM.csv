@@ -1,13 +1,13 @@
-Category,Item #,Component,Quantity,Total Price,Currency,Link,Notes
+Category,Item #,Component,Quantity,Total Price,Currency,Source URL,Notes
 Hardware,1,MEUS Racing M3280S Digital Micro Servo,2,31.98,USD,https://www.meusracing.com/products/m3280s-8kg-digital-micro-servo?srsltid=AY6E961yeoMBYKAde__eikY0O56Nflp8TENoJ4aftVhqgax8_34atLgc,8kg torque metal gear micro servo
-Hardware,2,MORFUM RC Driveshafts 40+40mm Hard Steel 1144,4,13.80,USD,https://www.amazon.com/clp/B0DPFRJYC1,Hardened steel driveshafts
-Electronics,3,Furitek VORTEX-X 2835 5600KV + 60A ESC,1,129.99,USD,https://furitek.com/products/furitek-vortex-x-brushless-sensored-power-system-with-3-17mm-shaft-motor-for-losi-1-18-mini-lmt?variant=51898943865197,Sensored brushless power system 3.17mm shaft
-Power,4,Ovonic 2S 2200mAh 50C LiPo Battery,1,21.35,USD,https://us.ovonicshop.com/products/ovonic-50c-2200mah-2s1p-xt60-and-trx-2pcs-lipo-battery,7.4V LiPo XT60/TRX
-Wheels,5,Granite Grom UpGrade RC Dirt Claw Pre-Mounted Belted Tires UPG-10008,1,29.99,USD,https://www.amainhobbies.com/upgrade-rc-dirt-claw-premounted-belted-tires-for-arrma-granite-grom-4-upg-10008/p1615608,Belted tires prevent high-speed ballooning
-Electronics,6,ESP32 Dev Module (1 + spare),2,28123,NGN,https://share.temu.com/7jsfUS5GCPB,Primary controller + spare
-Sensors,7,MPU6050 Gyro Accelerometer,2,12341,NGN,https://www.temu.com/ng,6-axis IMU for gyro assist and auto-level
-Power,8,ISDT 608AC Smart LiPo Charger,1,139868,NGN,https://www.aliexpress.com/item/1005006835278451.html,Smart AC/DC balance charger
-Fabricated,9,8T Pinion Gear 3.17mm bore,1,0,NGN,Local supplier,Pinion for Furitek motor shaft
-Fabricated,10,DIY LiPo Safe Bag / Container,1,0,NGN,DIY,Fabricated fire-resistant charging container
-Fabricated,11,Foam Tape for MPU6050,1,0,NGN,Local supplier,Vibration isolation
-Fabricated,12,JST & XT60 Connectors / Wires,1,0,NGN,Local supplier,Wiring and connectors
+Hardware,2,MORFUM RC Driveshafts 40+40mm Hard Steel 1144,4,13.80,USD,https://www.amazon.com/clp/B0DPFRJYC1,Hardened steel driveshafts for custom drivetrain
+Electronics,3,Furitek VORTEX-X 2835 5600KV + 60A ESC,1,129.99,USD,https://furitek.com/products/furitek-vortex-x-brushless-sensored-power-system-with-3-17mm-shaft-motor-for-losi-1-18-mini-lmt?variant=51898943865197,"Sensored brushless system, 3.17mm shaft"
+Power,4,Ovonic 2S 2200mAh 50C LiPo Battery,1,21.35,USD,https://us.ovonicshop.com/products/ovonic-50c-2200mah-2s1p-xt60-and-trx-2pcs-lipo-battery,7.4V LiPo with XT60 / TRX connector
+Wheels,5,UpGrade RC Dirt Claw Belted Tires (Granite Grom UPG-10008),1,29.99,USD,https://www.amainhobbies.com/upgrade-rc-dirt-claw-premounted-belted-tires-for-arrma-granite-grom-4-upg-10008/p1615608,Pre-mounted belted tires to prevent ballooning
+Electronics,6,ESP32 Dev Module (1 primary + 1 spare),2,28123,NGN,https://share.temu.com/7jsfUS5GCPB,Main vehicle controller + backup board
+Sensors,7,MPU6050 Gyro / Accelerometer,2,12341,NGN,https://www.temu.com/ng,6-axis IMU for gyro yaw assist and auto-leveling
+Power,8,iMAX B6 AC 80W LiPo Balance Charger (with 15V/6A adapter & cables),1,16776.71,NGN,https://rehmie.com.ng/p/imax-b6-ac-80w-rc-charger-b6ac-lipo-nimh-li-ion-nicd-battery-balance-charger-digital-lcd-rc-discharger-with15v6a-with-deans-or-tamiya-cable-198487,Safe smart balance charger with built-in power supply
+Drivetrain,9,8T Pinion Gear (3.17mm bore),1,1643.57,NGN,https://www.aliexpress.com/item/1005011997123626.html,Required to match Furitek 2835 motor shaft
+Wiring,10,Wiring & Connectors (JST servo extensions + XT60 connectors),1,2300,NGN,https://hub360.cc/shop/0603-servo-extender-30cm-12411,JST 30cm servo extender + XT60 connectors
+Wiring,11,Heat Shrink Tubing Set (164 pcs colored),1,1990,NGN,https://www.jumia.com.ng/kashemano-set-of-164-colored-heat-shrink-tubes-single-wire-conductor-21-8-cm-outdoor-use-418702907.html,Insulation for soldered connections
+Electronics,12,Voltage Sensor / Divider Module,2,8000,NGN,https://www.jumia.com.ng/voltage-sensor-module-generic-mpg98495.html,Protects ESP32 ADC pin when monitoring 2S LiPo voltage
