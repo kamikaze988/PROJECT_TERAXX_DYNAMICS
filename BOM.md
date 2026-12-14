@@ -29,3 +29,8 @@
 *   All items are selected for a custom 1/18 2WD-capable basher platform (**TERAXX X-CORE**).
 *   Belted tires and sensored brushless system are chosen to eliminate tire ballooning and low-speed cogging.
 *   Spare ESP32 and MPU6050 boards are included to avoid build stoppages from wiring faults or crash damage.
+
+## 💰 Cost Summary
+* **USD Items Subtotal:** $227.11 USD
+* **NGN Items Subtotal:** ₦71,401.39 NGN (~$46.07 USD)
+* **Grand Total (USD Equivalent):** **~$273.18 USD** (within $350 grant range)
