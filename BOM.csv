@@ -11,3 +11,8 @@ Drivetrain,9,8T Pinion Gear (3.17mm bore),1,NGN,1643.57,1.06,https://www.aliexpr
 Wiring,10,Wiring & Connectors (JST servo extensions + XT60),1,NGN,2300,1.48,https://hub360.cc/shop/0603-servo-extender-30cm-12411,JST 30cm servo extender + XT60 connectors (converted at ~1550 NGN/USD)
 Wiring,11,Heat Shrink Tubing Set (164 pcs colored),1,NGN,1990,1.28,https://www.jumia.com.ng/kashemano-set-of-164-colored-heat-shrink-tubes-single-wire-conductor-21-8-cm-outdoor-use-418702907.html,Insulation for soldered connections (converted at ~1550 NGN/USD)
 Electronics,12,Voltage Sensor / Divider Module,2,NGN,8000,5.16,https://www.jumia.com.ng/voltage-sensor-module-generic-mpg98495.html,Protects ESP32 ADC pin when monitoring 2S LiPo voltage (converted at ~1550 NGN/USD)
+
+## 💰 Cost Summary
+* **USD Items Subtotal:** $227.11 USD
+* **NGN Items Subtotal:** ₦71,401.39 NGN (~$46.07 USD)
+* **Grand Total (USD Equivalent):** **~$273.18 USD** (within $350 grant range)
