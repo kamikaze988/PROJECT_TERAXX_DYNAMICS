@@ -1,3 +1,5 @@
+<img width="1600" height="1200" alt="1000006939" src="https://github.com/user-attachments/assets/4775ee7f-b5fd-4e11-95e7-9b3744b90665" />
+<img width="1536" height="1152" alt="1000007523" src="https://github.com/user-attachments/assets/3af703dc-6eed-4f0c-8919-4e6f26705504" />
 TITLE: PROJECT_TERAXX_DYNAMICS (THE X-CORE VERSION)
 AUTHOR: KAMIKAZE
 Description: TERAXX X-CORE is a scratch-built  RC car that uses custom ESP32 to process c++ logic and signals. this firmware  bridges the gap between hobbyist vehicle and autonomous robotics.
